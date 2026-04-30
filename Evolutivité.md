@@ -87,14 +87,12 @@ Configuration cible :
 
 ```yaml
 ms6-validateur-capteur:
-  image: ghcr.io/mi202626/urbanhub/ms6-validateur:latest
+  image: ghcr.io/tsioryrobson/urbanhub/ms6-validateur:latest
   container_name: ms6-validateur-capteur
   ports:
     - "8006:8000"
   restart: unless-stopped
 ```
-
-Note d'anonymisation : l'identifiant [`mi202626`](https://github.com/MI202626/UrbanHub) utilisé dans l'image [`ghcr.io/mi202626/urbanhub/ms6-validateur`](https://ghcr.io/mi202626/urbanhub/ms6-validateur) remplace mon nom personnel afin de respecter la consigne de ne pas mettre mon nom dans les devoirs.
 
 Points importants :
 
