@@ -194,8 +194,8 @@ docker push ${{ env.IMAGE_NAME }}:latest
 Images produites :
 
 ```text
-ghcr.io/mi202626/urbanhub/ms6-validateur:${{ github.sha }}
-ghcr.io/mi202626/urbanhub/ms6-validateur:latest
+ghcr.io/tsioryrobson/urbanhub/ms6-validateur:${{ github.sha }}
+ghcr.io/tsioryrobson/urbanhub/ms6-validateur:latest
 ```
 
 ## 4. Job `deploy-staging`
@@ -220,7 +220,7 @@ Variables globales :
 
 - `PYTHON_VERSION`: `3.11`
 - `SERVICE_DIR`: `ms6-validateur-capteur`
-- `IMAGE_NAME`: `ghcr.io/mi202626/urbanhub/ms6-validateur`
+- `IMAGE_NAME`: `ghcr.io/tsioryrobson/urbanhub/ms6-validateur`
 
 
 Secrets attendus :
